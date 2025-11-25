@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suresh Kirana Store</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        /* BIG HEADER */
+        header {
+            background: #ff9933;
+            padding: 30px;
+            text-align: center;
+            color: white;
+            font-size: 35px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Contact Bar */
+        .contact-bar {
+            background: #333;
+            color: white;
+            padding: 12px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        /* Slider */
+        .category-slider {
+            display: flex;
+            overflow-x: auto;
+            gap: 15px;
+            padding: 15px;
+            background: #fff;
+            white-space: nowrap;
+            scroll-behavior: smooth;
+        }
+
+        .category-slider::-webkit-scrollbar {
+            height: 6px;
+        }
+        .category-slider::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 5px;
+        }
+
+        .category-box {
+            min-width: 200px;
+            padding: 15px;
+            background: #ffeed6;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+            cursor: pointer;
+        }
+
+        /* Sections */
+        .section {
+            padding: 25px;
+        }
+
+        h2 {
+            color: #d35400;
+            margin-bottom: 10px;
+        }
+
+        .product-box {
+            background: #fff;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 8px;
+            font-size: 17px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>Suresh Kirana Store</header>
+
+<!-- CONTACT BAR -->
+<div class="contact-bar">
+    Contact: 9893989303 | Timing: 9:00 AM to 10:00 PM | Address: Beoharbagh, Near Pandey Hospital
+</div>
+
+<!-- Sliding Categories -->
+<div class="category-slider">
+    <div class="category-box" onclick="location='#grains'">Grains & Pulses</div>
+    <div class="category-box" onclick="location='#dairy'">Dairy & Bread</div>
+    <div class="category-box" onclick="location='#drinks'">Drinks & Snacks</div>
+    <div class="category-box" onclick="location='#cleaner'">Home Cleaner</div>
+</div>
+
+<!-- LONG Webpage Sections -->
+
+<!-- Grains & Pulses -->
+<div class="section" id="grains">
+    <h2>Grains & Pulses</h2>
+    <div class="product-box">Rice</div>
+    <div class="product-box">Flour</div>
+    <div class="product-box">Pulses</div>
+    <div class="product-box">Chickpeas</div>
+    <div class="product-box">Oats</div>
+    <div class="product-box">Wheat</div>
+</div>
+
+<!-- Dairy & Bread -->
+<div class="section" id="dairy">
+    <h2>Dairy & Bread</h2>
+    <div class="product-box">Milk</div>
+    <div class="product-box">Curd</div>
+    <div class="product-box">Paneer</div>
+    <div class="product-box">Butter</div>
+    <div class="product-box">Cheese</div>
+    <div class="product-box">Lassi</div>
+    <div class="product-box">White Bread</div>
+    <div class="product-box">Brown Bread</div>
+    <div class="product-box">Peanut Butter</div>
+</div>
+
+<!-- Drinks & Snacks -->
+<div class="section" id="drinks">
+    <h2>Drinks & Snacks</h2>
+    <div class="product-box">Filtered Water</div>
+    <div class="product-box">Coca-Cola</div>
+    <div class="product-box">Thumbs Up</div>
+    <div class="product-box">Sprite</div>
+    <div class="product-box">Frooti</div>
+    <div class="product-box">Maaza</div>
+    <div class="product-box">Lahori Zeera</div>
+    <div class="product-box">Fanta</div>
+    <div class="product-box">Limca</div>
+</div>
+
+<!-- Home Cleaner -->
+<div class="section" id="cleaner">
+    <h2>Home Cleaner</h2>
+    <div class="product-box">Tide</div>
+    <div class="product-box">Surf Excel</div>
+    <div class="product-box">Dish Bars</div>
+    <div class="product-box">Harpic</div>
+    <div class="product-box">Acid</div>
+    <div class="product-box">Air Freshner</div>
+</div>
+
+</body>
+</html>
